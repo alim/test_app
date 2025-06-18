@@ -3,5 +3,5 @@ import "@hotwired/turbo-rails"
 import "controllers"
 
 // Add bootstrap javascript files
-import "popper"
+import "@popperjs/core"
 import "bootstrap"
